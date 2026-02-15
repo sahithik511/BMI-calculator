@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Advanced BMI Calculator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1>BMI Calculator</h1>
+
+    <div class="row">
+      <input type="number" id="age" placeholder="Age">
+      
+      <select id="gender">
+        <option value="">Gender</option>
+        <option>Male</option>
+        <option>Female</option>
+      </select>
+    </div>
+
+    <input type="number" id="weight" placeholder="Weight (kg)">
+
+    <h3>Height</h3>
+    <div class="row">
+      <input type="number" id="cm" placeholder="cm">
+      <span>OR</span>
+      <input type="number" id="feet" placeholder="feet">
+      <input type="number" id="inch" placeholder="inch">
+    </div>
+
+    <button onclick="calculateBMI()">Calculate BMI</button>
+    <button class="reset" onclick="resetFields()">Reset</button>
+
+    <div id="result"></div>
+    <div id="category"></div>
+    <div id="tips"></div>
+  </div>
+
+<script src="script.js"></script>
+</body>
+</html>
